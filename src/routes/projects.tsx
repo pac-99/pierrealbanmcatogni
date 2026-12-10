@@ -31,19 +31,19 @@ const projects: Project[] = [
   },
   {
     index: "02",
+    title: "COURTS: An AI-Powered Platform for Pickleball Players",
+    status: "Product Management class project, continued independently · Prototype",
+    summary:
+      "In BYU's Product Management course, a team of fellow students and I developed COURTS, a platform that shows pickleball players how busy nearby courts are so they can choose where to play. Within the team, I built the prototypes, mapped the user flows and designed the business model and go-to-market plan. I have since continued the project on my own, testing computer vision to estimate court occupancy from the visuals players share and from potential camera systems.",
+    tags: ["Computer Vision", "Prototyping", "User Flows", "Go-to-Market"],
+  },
+  {
+    index: "03",
     title: "PERSPECTIVE: Underreported Geopolitical Insights",
     status: "Personal project · Prototype",
     summary:
       "A geopolitical intelligence platform I built with Claude to cover what mainstream international news overlooks. AI agents source and synthesize local, international and scholarly reporting, then organize it by country on an interactive world map with a curated library of articles and research.",
     tags: ["Claude", "Agentic AI", "Data Visualization", "Information Architecture"],
-  },
-  {
-    index: "03",
-    title: "Investor Portal for a Swiss International School Group",
-    status: "Client work for Capital Engagement",
-    summary:
-      "A web portal I designed and built to present a private international school group in Switzerland to prospective investors. It sets out the group's business and real estate assets with their financial performance, so an investor can assess each opportunity in one place.",
-    tags: ["Web Design", "Investor Relations", "AI-Assisted Development", "UX/UI Design"],
   },
   {
     index: "04",
@@ -55,19 +55,19 @@ const projects: Project[] = [
   },
   {
     index: "05",
-    title: "COURTS: An AI-Powered Platform for Pickleball Players",
-    status: "Product Management class project, continued independently · Prototype",
-    summary:
-      "In BYU's Product Management course, a team of fellow students and I developed COURTS, a platform that shows pickleball players how busy nearby courts are so they can choose where to play. Within the team, I built the prototypes, mapped the user flows and designed the business model and go-to-market plan. I have since continued the project on my own, testing computer vision to estimate court occupancy from the visuals players share and from potential camera systems.",
-    tags: ["Computer Vision", "Prototyping", "User Flows", "Go-to-Market"],
-  },
-  {
-    index: "06",
     title: "Personal Tools",
     status: "Personal projects · In daily use",
     summary:
       "Tools I designed and built with Claude to remove recurring friction from my daily routine, each taken from a first prototype to an app I rely on. My nutrition tracker replaces premium mainstream apps: I speak, type or send a picture of a meal, an integrated API turns it into macros, and a recommended health plan (e.i., nutrition and training) adjusts alongside it. My movie watchlist uses AI to match each title I add and enriches it from TMDB and OMDb, with an aggregated score from major rating systems. It offers every filter I need to choose a film and recommends titles when I am looking for something specific, with Apple-like ergonomics and user experience. My restaurant guide uses my Google Maps saved places as its source and lets me filter them however I need. I plan to extend it to all my saved lists in Google Maps, so I can filter each one as I wish, which Google Maps does not currently allow. All three run as standalone apps and web-apps on my iPhone.",
     tags: ["Claude", "Vercel", "Google Sheets", "Prototyping"],
+  },
+  {
+    index: "06",
+    title: "Investor Portal for a Swiss International School Group",
+    status: "Client work for Capital Engagement",
+    summary:
+      "A web portal I designed and built to present a private international school group in Switzerland to prospective investors. It sets out the group's business and real estate assets with their financial performance, so an investor can assess each opportunity in one place.",
+    tags: ["Web Design", "Investor Relations", "AI-Assisted Development", "UX/UI Design"],
   },
   {
     index: "07",
