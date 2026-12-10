@@ -63,19 +63,19 @@ const projects: Project[] = [
   },
   {
     index: "06",
+    title: "Personal Tools",
+    status: "Personal projects · In daily use",
+    summary:
+      "Tools I designed and built with Claude to remove recurring friction from my daily routine, each taken from a first prototype to an app I rely on. My nutrition tracker replaces premium mainstream apps: I speak, type or send a picture of a meal, an integrated API turns it into macros, and a recommended health plan (e.i., nutrition and training) adjusts alongside it. My movie watchlist uses AI to match each title I add and enriches it from TMDB and OMDb, with an aggregated score from major rating systems. It offers every filter I need to choose a film and recommends titles when I am looking for something specific, with Apple-like ergonomics and user experience. My restaurant guide uses my Google Maps saved places as its source and lets me filter them however I need. I plan to extend it to all my saved lists in Google Maps, so I can filter each one as I wish, which Google Maps does not currently allow. All three run as standalone apps and web-apps on my iPhone.",
+    tags: ["Claude", "Vercel", "Google Sheets", "Prototyping"],
+  },
+  {
+    index: "07",
     title: "FOUDE: Family Recipe and Meal Planning App",
     status: "Family project · Product concept",
     summary:
       "A private app where my family keeps its recipes and plans meals for gatherings together. Relatives post recipes to a shared feed, vote on the dishes proposed for each event on a shared calendar, and send checkable shopping lists straight to WhatsApp.",
     tags: ["Product Concept", "UX/UI Design", "Prototyping"],
-  },
-  {
-    index: "07",
-    title: "Other Personal Tools",
-    status: "Personal projects · In daily use",
-    summary:
-      "Tools I designed and built with Claude to remove recurring friction from my daily routine, each taken from a first prototype to an app I rely on. My nutrition tracker replaces premium mainstream apps: I speak, type or send a picture of a meal, an integrated API turns it into macros, and a recommended health plan (e.i., nutrition and training) adjusts alongside it. My movie watchlist uses AI to match each title I add and enriches it from TMDB and OMDb, with an aggregated score from major rating systems. It offers every filter I need to choose a film and recommends titles when I am looking for something specific, with Apple-like ergonomics and user experience. My restaurant guide uses my Google Maps saved places as its source and lets me filter them however I need. I plan to extend it to all my saved lists in Google Maps, so I can filter each one as I wish, which Google Maps does not currently allow. All three run as standalone apps and web-apps on my iPhone.",
-    tags: ["Claude", "Vercel", "Google Sheets", "Prototyping"],
   },
   {
     index: "08",
