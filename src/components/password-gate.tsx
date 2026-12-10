@@ -26,6 +26,7 @@ export function PasswordGate({ children }: { children: React.ReactNode }) {
       if (ok) {
         window.sessionStorage.setItem(STORAGE_KEY, "1");
         setUnlocked(true);
+        window.dispatchEvent(new Event(STORAGE_KEY));
       } else {
         setError(true);
       }
@@ -74,4 +75,15 @@ export function PasswordGate({ children }: { children: React.ReactNode }) {
       )}
     </div>
   );
+}
+
+export function UnlockedOnly({ children }: { children: React.ReactNode }) {
+  const [unlocked, setUnlocked] = useState(false);
+  useEffect(() => {
+    const check = () => setUnlocked(window.sessionStorage.getItem(STORAGE_KEY) === "1");
+    check();
+    window.addEventListener(STORAGE_KEY, check);
+    return () => window.removeEventListener(STORAGE_KEY, check);
+  }, []);
+  return unlocked ? <>{children}</> : null;
 }

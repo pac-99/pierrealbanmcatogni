@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 
 import portrait from "@/assets/portrait.jpeg";
 import { Reveal } from "@/components/reveal";
-import { PasswordGate } from "@/components/password-gate";
+import { PasswordGate, UnlockedOnly } from "@/components/password-gate";
 
 export const Route = createFileRoute("/")({
   component: CV,
@@ -27,10 +27,10 @@ const experience: Role[] = [
   {
     company: "Cougar Strategy Group",
     location: "Provo, UT",
-    title: "Associate Consultant — Product",
+    title: "Associate Consultant, Product",
     period: "Jan. 2026 — May 2026",
     bullets: [
-      "Built an AI-powered evidence review platform integrated into the Microsoft ecosystem, automating consultant workflows and reducing case review time from 2–3 hours to 20–30 minutes.",
+      "Built an AI-powered evidence review platform integrated into the Microsoft ecosystem, automating consultant workflows and reducing case review time from 2 to 3 hours to 20 to 30 minutes.",
       "Partnered with management to map and refine evaluation workflows, test platform functionality, incorporate feedback and iterate on the platform, while standardizing evaluation criteria to improve recommendation quality and consistency.",
       "Created SOPs, process documentation, training materials, operational templates and handover guides to standardize workflows, support platform adoption and ensure continuity across teams.",
     ],
@@ -85,7 +85,7 @@ const experience: Role[] = [
     period: "Aug. 2022 — Apr. 2023",
     bullets: [
       "Ranked Top 5 nationally among 140+ fundraisers over a 9-month period, closing 1,020 donor commitments representing an estimated 215,000+ CHF in annualized retained revenue, with a 12% sign-out rate versus the 17% company average.",
-      "Coached a team of 9 using Scrum, doubling average daily deals per fundraiser from 3 to 6 — 50% above the company standard of 4 deals/day, sustained over multiple months.",
+      "Coached a team of 9 using Scrum, doubling average daily deals per fundraiser from 3 to 6, 50% above the company standard of 4 a day, sustained over several months.",
     ],
   },
   {
@@ -96,7 +96,7 @@ const experience: Role[] = [
     bullets: [
       "Appointed to leadership roles across 4 zones (30+ volunteers each) for 20 of 27 months, expanding teaching pools in each zone through targeted outreach strategies, volunteer training, and team coordination (e.g., 194 to 341 in the final zone).",
       "Managed community development initiatives in partnership with local NGOs and government organizations, coordinating diverse stakeholders to ensure successful project execution.",
-      "Trained and mentored 5 volunteers in strategic communication, stakeholder engagement, and leadership principles — 4 of whom went on to hold leadership roles themselves, extending the impact of the work well beyond my time in the field.",
+      "Trained and mentored 5 volunteers in communication and leadership; 4 went on to hold leadership roles.",
     ],
   },
 ];
@@ -148,12 +148,6 @@ function ContactStrip() {
         linkedin.com/in/pierre-alban-catogni
         <ArrowUpRight className="size-2 opacity-60 -translate-y-1" aria-hidden />
       </a>
-      <span className={pillBase}>
-        US:&nbsp;<a href="tel:+13852195806" className="inline-flex items-center gap-1 hover:text-foreground transition-colors">+1 385 219 5806<ArrowUpRight className="size-2 opacity-60 -translate-y-1" aria-hidden /></a>
-      </span>
-      <span className={pillBase}>
-        FR:&nbsp;<a href="tel:+33784867442" className="inline-flex items-center gap-1 hover:text-foreground transition-colors">+33 7 84 86 74 42<ArrowUpRight className="size-2 opacity-60 -translate-y-1" aria-hidden /></a>
-      </span>
     </>
   );
 
@@ -171,6 +165,12 @@ function ContactStrip() {
       <div className="mt-10 hidden sm:flex flex-wrap gap-x-8 gap-y-2 text-sm text-muted-foreground">
         {items}
       </div>
+
+      <UnlockedOnly>
+        <p className="mt-4 text-sm text-muted-foreground">
+          US: <a href="tel:+13852195806" className="hover:text-foreground transition-colors">+1 385 219 5806</a> · FR: <a href="tel:+33784867442" className="hover:text-foreground transition-colors">+33 7 84 86 74 42</a>
+        </p>
+      </UnlockedOnly>
     </>
   );
 }
@@ -250,7 +250,7 @@ function CV() {
           <Reveal delay={competencies.length * 80}>
             <p className="text-sm font-medium tracking-tight mb-3">Languages</p>
             <ul className="flex flex-wrap gap-x-2 gap-y-2">
-              {["French", "English", "German (Intermediate)"].map((i) => (
+              {["French (Native)", "English (Fluent)", "German (Intermediate)"].map((i) => (
                 <li key={i} className="text-[13px] text-foreground/75 border border-border rounded-full px-3 py-1">
                   {i}
                 </li>
@@ -287,7 +287,7 @@ function CV() {
 
       <footer className="py-12 text-xs text-muted-foreground border-t border-border/70 flex justify-between">
         <span>© Pierre-Alban M. Catogni</span>
-        <a href="mailto:pierrealban99@gmail.com" className="hover:text-foreground">Get in touch →</a>
+        <span className="flex gap-6"><a href="https://www.linkedin.com/in/pierre-alban-catogni" target="_blank" rel="noreferrer" className="hover:text-foreground">LinkedIn</a><a href="mailto:pierrealban99@gmail.com" className="hover:text-foreground">Get in touch →</a></span>
       </footer>
       </PasswordGate>
     </div>
